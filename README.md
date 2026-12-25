@@ -60,36 +60,32 @@ The	raw	file	has	152,230	rows	and	34	columns.	Cleaning	produced	150,775	rows	and
 
 ### References
 
-- [Dataset	author	or	organisation].	(2016).	Boston	Police	Department	field	interviews	2011-2015	(11-00091)	[Data	set].	Kaggle.	[URL].	Accessed	[date]. 
+- Arthur, D., & Vassilvitskii, S. (2007). k-means++: The advantages of careful seeding. In Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms (pp. 1027–1035). Society for Industrial and Applied Mathematics.
 
-- Arthur,	D.,	&	Vassilvitskii,	S.	(2007).	k-means++:	The	advantages	of	careful	seeding.	In	Proceedings	of	the	Eighteenth	Annual	ACM-SIAM	Symposium	on	Discrete Algorithms	(pp.	1027-1035).	Society	for	Industrial	and	Applied	Mathematics.
+- Center for Policing Equity. (2018). Boston Police Department field interviews 2011–2015 (11-00091) [Data set]. Kaggle. https://www.kaggle.com/datasets/center-for-policing-equity/data-science-for-good
 
-- Cramér,	H.	(1946).	Mathematical	Methods	of	Statistics.	Princeton	University	Press.
+- Cramér, H. (1946). Mathematical methods of statistics. Princeton University Press.
 
-- Harris,	C.	R.,	Millman,	K.	J.,	van	der	Walt,	S.	J.,	et	al.	(2020).	Array	programming	with	NumPy.	Nature,	585,	357-362.	https://numpy.org
+- Harris, C. R., Millman, K. J., van der Walt, S. J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N. J., Kern, R., Picus, M., Hoyer, S., van Kerkwijk, M. H., Brett, M., Haldane, A., del Río, J. F., Wiebe, M., Peterson, P., ... Oliphant, T. E. (2020). Array programming with NumPy. Nature, 585(7825), 357–362.
 
-- Hunter,	J.	D.	(2007).	Matplotlib:	A	2D	graphics	environment.	Computing	in	Science	&	Engineering,	9(3),	90-95.	https://matplotlib.org
+- Hubert, L., & Arabie, P. (1985). Comparing partitions. Journal of Classification, 2(1), 193–218.
 
-- Jolliffe,	I.	T.	(2002).	Principal	Component	Analysis	(2nd	ed.).	Springer.
+- Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. Computing in Science & Engineering, 9(3), 90–95.
 
-- Kluyver,	T.,	Ragan-Kelley,	B.,	Pérez,	F.,	et	al.	(2016).	Jupyter	Notebooks:	a	publishing	format	for	reproducible	computational	workflows.	In	Positioning	and	Power	in Academic	Publishing:	Players,	Agents	and	Agendas	(pp.	87-90).	IOS	Press.	https://jupyter.org
+- Jolliffe, I. T. (2002). Principal component analysis (2nd ed.). Springer.
 
-- Lloyd,	S.	P.	(1982).	Least	squares	quantization	in	PCM.	IEEE	Transactions	on	Information	Theory,	28(2),	129-137.
+- Lloyd, S. P. (1982). Least squares quantization in PCM. IEEE Transactions on Information Theory, 28(2), 129–137.
+McKinney, W. (2010). Data structures for statistical computing in Python. In S. van der Walt & J. Millman (Eds.), Proceedings of the 9th Python in Science Conference (pp. 56–61).
 
-- McKinney,	W.	(2010).	Data	structures	for	statistical	computing	in	Python.	In	Proceedings	of	the	9th	Python	in	Science	Conference	(pp.	56-61). https://pandas.pydata.org
+- Pearson, K. (1900). On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling. Philosophical Magazine, 50(302), 157–175.
 
-- Pearson,	K.	(1900).	On	the	criterion	that	a	given	system	of	deviations	from	the	probable	in	the	case	of	a	correlated	system	of	variables	is	such	that	it	can	be	reasonably supposed	to	have	arisen	from	random	sampling.	Philosophical	Magazine,	50(302),	157-175.
+- Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12, 2825–2830.
 
-- Pedregosa,	F.,	Varoquaux,	G.,	Gramfort,	A.,	Michel,	V.,	Thirion,	B.,	Grisel,	O.,	et	al.	(2011).	Scikit-learn:	Machine	learning	in	Python.	Journal	of	Machine	Learning Research,	12,	2825-2830.	https://scikit-learn.org
+- Python Software Foundation. (2024). Python Language Reference (Version 3.13) [Computer software]. https://docs.python.org/3.13/
 
-- Python	Software	Foundation.	(2024).	Python	Language	Reference,	version	3.13.	https://docs.python.org/3.13/
+- Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. Journal of Computational and Applied Mathematics, 20, 53–65.
 
-- Rousseeuw,	P.	J.	(1987).	Silhouettes:	A	graphical	aid	to	the	interpretation	and	validation	of	cluster	analysis.	Journal	of	Computational	and	Applied	Mathematics,	20, 53-65.
-
-- Virtanen,	P.,	Gommers,	R.,	Oliphant,	T.	E.,	et	al.	(2020).	SciPy	1.0:	Fundamental	algorithms	for	scientific	computing	in	Python.	Nature	Methods,	17,	261-272. https://scipy.org
-
-- Waskom,	M.	(2021).	seaborn:	Statistical	data	visualization.	Journal	of	Open	Source	Software,	6(60),	3021.	https://seaborn.pydata.org
-
+- Virtanen, P., Gommers, R., Oliphant, T. E., Haberland, M., Reddy, T., Cournapeau, D., Burovski, E., Peterson, P., Weckesser, W., Bright, J., van der Walt, S. J., Brett, M., Wilson, J., Millman, K. J., Mayorov, N., Nelson, A. R. J., Jones, E., Kern, R., Larson, E., ... SciPy 1.0 Contributors. (2020). SciPy 1.0: Fundamental algorithms for scientific computing in Python. Nature Methods, 17(3), 261–272.
 
 
 
