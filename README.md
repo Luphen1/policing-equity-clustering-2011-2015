@@ -58,7 +58,6 @@ The	raw	file	has	152,230	rows	and	34	columns.	Cleaning	produced	150,775	rows	and
 - Choosing	K:	the	silhouette	score	is	highest	at	K	=	8	(0.213)	and	K	=	2	(0.207).	It	is	lower	at	K	=	4	(0.167).	The	notebook	uses	K	=	4	for	description.
 
 
-
 ### References
 
 - [Dataset	author	or	organisation].	(2016).	Boston	Police	Department	field	interviews	2011-2015	(11-00091)	[Data	set].	Kaggle.	[URL].	Accessed	[date]. 
