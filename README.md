@@ -65,8 +65,6 @@ The	raw	file	has	152,230	rows	and	34	columns.	Cleaning	produced	150,775	rows	and
 
 - Arthur,	D.,	&	Vassilvitskii,	S.	(2007).	k-means++:	The	advantages	of	careful	seeding.	In	Proceedings	of	the	Eighteenth	Annual	ACM-SIAM	Symposium	on	Discrete Algorithms	(pp.	1027-1035).	Society	for	Industrial	and	Applied	Mathematics.
 
-- Course:	[Name],	Task	2	“Policing	Equityˮ,	DLBDSEDAV01	Exploratory	Data	Analysis	and	Visualization,	IU	Internationale	Hochschule.	[Date].
-
 - Cramér,	H.	(1946).	Mathematical	Methods	of	Statistics.	Princeton	University	Press.
 
 - Harris,	C.	R.,	Millman,	K.	J.,	van	der	Walt,	S.	J.,	et	al.	(2020).	Array	programming	with	NumPy.	Nature,	585,	357-362.	https://numpy.org
